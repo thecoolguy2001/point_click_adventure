@@ -190,8 +190,8 @@
         <!-- loose book sticks out -->
         ${!state.flags.bookPulled ? `<rect x="196" y="100" width="34" height="58" fill="#7a2330" stroke="#ffd874" stroke-width="1.5"/>` : `<rect x="200" y="100" width="20" height="58" fill="#3a121a" stroke="#0a0805"/>`}
       </g>
-      ${!state.flags.bookPulled ? hit("looseBook","Pull the protruding book",192,96,42,64) : ""}
       ${hit("bookshelf","Bookshelf",60,70,240,370)}
+      ${!state.flags.bookPulled ? hit("looseBook","Pull the protruding book",192,96,42,64) : ""}
 
       <!-- fallen brass key on the floor -->
       ${keyVisible ? `<g transform="translate(150,470) rotate(18)">
