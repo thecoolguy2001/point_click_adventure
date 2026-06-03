@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blackwood Manor — A Point &amp; Click Adventure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- ===== TITLE SCREEN ===== -->
+<section id="title-screen" class="screen is-active">
+  <div class="title-fog"></div>
+  <div class="title-inner">
+    <p class="title-kicker">A Gothic Point &amp; Click Adventure</p>
+    <h1 class="title-name">Blackwood<br><span>Manor</span></h1>
+    <div class="title-candle" aria-hidden="true">
+      <div class="candle-body"></div>
+      <div class="candle-flame"></div>
+      <div class="candle-glow"></div>
+    </div>
+    <p class="title-blurb">
+      The carriage left you at the gate at dusk. You do not remember
+      stepping inside. Now the door is bolted, the candle burns low,
+      and something in the dark is patient.
+    </p>
+    <button id="begin-btn" class="btn btn-primary">Enter the Manor</button>
+    <p class="title-hint">Click to examine &middot; Click an item to hold it &middot; Then click where to use it</p>
+  </div>
+</section>
+
+<!-- ===== GAME ===== -->
+<main id="game" class="screen" aria-hidden="true">
+  <header id="hud-top">
+    <span id="room-name" class="room-name">&nbsp;</span>
+    <span class="top-ornament">&#10070;</span>
+    <button id="sound-btn" class="icon-btn" title="Toggle ambience" aria-pressed="false">
+      <span class="sound-on">&#9834; ambience</span>
+    </button>
+  </header>
+
+  <div id="scene-stage">
+    <div id="scene-mount"><!-- SVG room injected here --></div>
+    <div class="overlay overlay-light" aria-hidden="true"></div>
+    <div class="overlay overlay-fog" aria-hidden="true"></div>
+    <div class="overlay overlay-vignette" aria-hidden="true"></div>
+    <div class="overlay overlay-grain" aria-hidden="true"></div>
+    <div id="iris" class="overlay overlay-iris" aria-hidden="true"></div>
+    <div id="tooltip" class="tooltip" aria-hidden="true"></div>
+  </div>
+
+  <footer id="hud-bottom">
+    <div id="message-panel" class="message-panel">
+      <p id="message-text" class="message-text"></p>
+    </div>
+    <div id="inventory" class="inventory">
+      <p class="inv-label">Pockets</p>
+      <div id="inv-slots" class="inv-slots"></div>
+    </div>
+  </footer>
+
+  <div id="held-cursor" class="held-cursor" aria-hidden="true"></div>
+</main>
+
+<!-- ===== WIN SCREEN ===== -->
+<section id="win-screen" class="screen">
+  <div class="title-fog"></div>
+  <div class="title-inner">
+    <p class="title-kicker">&mdash; you escaped &mdash;</p>
+    <h1 class="title-name win-name">Free</h1>
+    <p class="title-blurb">
+      The great door groans open and the cold night pours in. You stumble
+      down the steps into the wet grass, lungs burning, the manor black and
+      silent behind you. Whatever waited there will have to wait a while longer.
+    </p>
+    <button id="replay-btn" class="btn btn-primary">Play Again</button>
+  </div>
+</section>
+
+<script src="game.js"></script>
+</body>
+</html>
