@@ -41,3 +41,4 @@ open index.html        # macOS
 | `index.html` | Screens (title / game / win) and HUD structure |
 | `style.css`  | Gothic theme, atmosphere overlays, animations |
 | `game.js`    | Engine: rooms, items, puzzle logic, interactions |
+
